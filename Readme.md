@@ -110,7 +110,7 @@ You can later enhance logic (machine learning, heuristics, etc.).
                                    | SMS/Email Alerts / Account Lock |
                                    +----------------------------------+
 ```
-
+![img_3.png](img_3.png)
 ---
 
 # ⚙️ **5. Technologies Used**
